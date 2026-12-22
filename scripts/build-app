@@ -1,0 +1,44 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+config="${1:-release}"
+case "$config" in release|debug) ;; *) echo "Usage: scripts/build-app [release|debug]" >&2; exit 2;; esac
+scripts/fetch-rune
+cargo_flags=(build --locked)
+if [[ "$config" == "release" ]]; then cargo_flags+=(--release); fi
+if [[ "${GLYPHGRID_OFFLINE:-0}" == "1" ]]; then cargo_flags+=(--offline); fi
+scripts/cargow "${cargo_flags[@]}"
+scripts/swiftw build -c "$config" --product glyph-session
+scripts/swiftw build -c "$config" --product glyphgrid
+bin="$(scripts/swiftw build -c "$config" --show-bin-path)"
+rune="$PWD/.build/rune-target/$config/glyphgrid-rune"
+out="$PWD/dist"
+mkdir -p "$out"
+stage="$(mktemp -d "$out/.stage.XXXXXX")"
+trap 'rm -rf "$stage"' EXIT
+bundle="$stage/GlyphGrid.app"
+r="$bundle/Contents/Resources"
+mkdir -p "$bundle/Contents/MacOS" "$r/Engine" "$stage/cli"
+cp scripts/Info.plist "$bundle/Contents/Info.plist"
+cp "$rune" "$bundle/Contents/MacOS/GlyphGrid"
+cp "$rune" "$stage/cli/glyphgrid-render"
+cp "$bin/glyph-session" "$r/Engine/glyph-session"
+cp "$bin/glyphgrid" "$stage/cli/glyphgrid"
+cp -R "$bin/GlyphGrid_GlyphCore.bundle" "$r/Engine/"
+cp -R "$bin/GlyphGrid_GlyphCore.bundle" "$stage/cli/"
+cp LICENSE THIRD-PARTY.md "$r/"
+cp LICENSE THIRD-PARTY.md "$stage/cli/"
+cp .build/rune-deps/rune/LICENSE "$r/RUNE-LICENSE.txt"
+cp .build/rune-deps/rune/LICENSE "$stage/cli/RUNE-LICENSE.txt"
+for notice in Inter-LICENSE.txt IBMPlexMono-LICENSE.txt; do
+  cp ".build/rune-deps/rune/crates/rune/assets/$notice" "$r/"
+  cp ".build/rune-deps/rune/crates/rune/assets/$notice" "$stage/cli/"
+done
+CLANG_MODULE_CACHE_PATH="$PWD/.build/local-cache/clang" swift scripts/Icon.swift "$stage"
+cp "$stage/AppIcon.icns" "$r/"
+codesign --force --sign - "$r/Engine/glyph-session"
+codesign --force --sign - "$bundle"
+rm -rf "$out/GlyphGrid.app" "$out/cli"
+mv "$bundle" "$stage/cli" "$out/"
+echo "$out/GlyphGrid.app"
+echo "$out/cli/glyphgrid"

@@ -1,0 +1,11 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+base="$PWD/.build/rune-toolchain"
+if [[ -x "$base/cargo/bin/cargo" ]]; then
+  export CARGO_HOME="$base/cargo" RUSTUP_HOME="$base/rustup"
+  export PATH="$CARGO_HOME/bin:$PATH"
+fi
+export CARGO_TARGET_DIR="$PWD/.build/rune-target"
+export CARGO_NET_GIT_FETCH_WITH_CLI=true
+exec cargo "$@" --manifest-path "$PWD/Rune/Cargo.toml"

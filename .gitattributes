@@ -1,0 +1,3 @@
+Sources/GlyphCore/Fonts/** linguist-vendored
+*.flf -text
+scripts/* text eol=lf

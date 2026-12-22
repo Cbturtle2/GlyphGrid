@@ -1,0 +1,11 @@
+#!/bin/bash
+# Use project-local caches so builds work in restricted workspaces.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+root="$PWD/.build/local-cache"
+mkdir -p "$root/clang" "$root/swiftpm"
+export CLANG_MODULE_CACHE_PATH="$root/clang"
+export SWIFTPM_MODULECACHE_OVERRIDE="$root/clang"
+command="$1"
+shift
+exec swift "$command" --build-system native --disable-sandbox --cache-path "$root/swiftpm" --manifest-cache none "$@"

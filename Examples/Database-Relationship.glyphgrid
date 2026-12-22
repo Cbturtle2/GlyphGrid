@@ -1,0 +1,245 @@
+{
+  "elements" : [
+    {
+      "anchors" : [
+
+      ],
+      "automatic" : true,
+      "box" : {
+        "height" : 8,
+        "origin" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "width" : 18
+      },
+      "crowStyle" : "Orthogonal",
+      "end" : {
+        "cell" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "offset" : 0.5,
+        "side" : "Right"
+      },
+      "endTip" : "Arrow",
+      "hidden" : false,
+      "id" : "9850136E-BE72-4E93-872E-583999635065",
+      "kind" : "Rectangle",
+      "labelOffset" : {
+        "x" : 0,
+        "y" : -1
+      },
+      "labelPosition" : 0.5,
+      "locked" : false,
+      "marks" : [
+
+      ],
+      "name" : "Orders",
+      "opacity" : 0.42,
+      "routing" : "Orthogonal",
+      "start" : {
+        "cell" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "offset" : 0.5,
+        "side" : "Right"
+      },
+      "startTip" : "None",
+      "style" : {
+        "border" : "Rounded",
+        "borderInk" : "#367f71",
+        "dashOff" : 1,
+        "dashOn" : 0,
+        "figLayout" : "Default",
+        "fill" : "",
+        "fillInk" : "",
+        "font" : "Standard",
+        "horizontal" : "Center",
+        "ink" : "",
+        "lineShift" : 0,
+        "opaque" : true,
+        "padding" : 0,
+        "reverseRows" : false,
+        "shadow" : "",
+        "shadowInk" : "",
+        "shadowOffset" : {
+          "x" : 1,
+          "y" : 1
+        },
+        "sweep" : "Across",
+        "vertical" : "Middle",
+        "wrap" : false
+      },
+      "text" : "ORDERS\n──────────\nid     PK\nuser   FK",
+      "waypoints" : [
+
+      ]
+    },
+    {
+      "anchors" : [
+
+      ],
+      "automatic" : true,
+      "box" : {
+        "height" : 8,
+        "origin" : {
+          "x" : 34,
+          "y" : 0
+        },
+        "width" : 18
+      },
+      "crowStyle" : "Orthogonal",
+      "end" : {
+        "cell" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "offset" : 0.5,
+        "side" : "Right"
+      },
+      "endTip" : "Arrow",
+      "hidden" : false,
+      "id" : "06E3F350-297F-40AF-B691-F9B0C73734B2",
+      "kind" : "Rectangle",
+      "labelOffset" : {
+        "x" : 0,
+        "y" : -1
+      },
+      "labelPosition" : 0.5,
+      "locked" : false,
+      "marks" : [
+
+      ],
+      "name" : "Customers",
+      "opacity" : 0.42,
+      "routing" : "Orthogonal",
+      "start" : {
+        "cell" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "offset" : 0.5,
+        "side" : "Right"
+      },
+      "startTip" : "None",
+      "style" : {
+        "border" : "Rounded",
+        "borderInk" : "#5979d9",
+        "dashOff" : 1,
+        "dashOn" : 0,
+        "figLayout" : "Default",
+        "fill" : "",
+        "fillInk" : "",
+        "font" : "Standard",
+        "horizontal" : "Center",
+        "ink" : "",
+        "lineShift" : 0,
+        "opaque" : true,
+        "padding" : 0,
+        "reverseRows" : false,
+        "shadow" : "",
+        "shadowInk" : "",
+        "shadowOffset" : {
+          "x" : 1,
+          "y" : 1
+        },
+        "sweep" : "Across",
+        "vertical" : "Middle",
+        "wrap" : false
+      },
+      "text" : "CUSTOMERS\n──────────\nid      PK\nemail",
+      "waypoints" : [
+
+      ]
+    },
+    {
+      "anchors" : [
+
+      ],
+      "automatic" : true,
+      "box" : {
+        "height" : 1,
+        "origin" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "width" : 1
+      },
+      "crowStyle" : "Orthogonal",
+      "end" : {
+        "cell" : {
+          "x" : 42,
+          "y" : 3
+        },
+        "offset" : 0.5,
+        "side" : "Left",
+        "target" : "06E3F350-297F-40AF-B691-F9B0C73734B2"
+      },
+      "endTip" : "Exactly one",
+      "hidden" : false,
+      "id" : "A4297AEB-6934-4E8B-A21B-D85D4039E737",
+      "kind" : "Line",
+      "labelOffset" : {
+        "x" : 0,
+        "y" : -1
+      },
+      "labelPosition" : 0.5,
+      "locked" : false,
+      "marks" : [
+
+      ],
+      "name" : "Orders → Customers",
+      "opacity" : 0.42,
+      "routing" : "Orthogonal",
+      "start" : {
+        "cell" : {
+          "x" : 8,
+          "y" : 3
+        },
+        "offset" : 0.5,
+        "side" : "Right",
+        "target" : "9850136E-BE72-4E93-872E-583999635065"
+      },
+      "startTip" : "Zero or many",
+      "style" : {
+        "border" : "Light",
+        "borderInk" : "",
+        "dashOff" : 1,
+        "dashOn" : 0,
+        "figLayout" : "Default",
+        "fill" : "",
+        "fillInk" : "",
+        "font" : "Standard",
+        "horizontal" : "Left",
+        "ink" : "",
+        "lineShift" : 0,
+        "opaque" : false,
+        "padding" : 0,
+        "reverseRows" : false,
+        "shadow" : "",
+        "shadowInk" : "",
+        "shadowOffset" : {
+          "x" : 1,
+          "y" : 1
+        },
+        "sweep" : "Across",
+        "vertical" : "Top",
+        "wrap" : false
+      },
+      "text" : "",
+      "waypoints" : [
+
+      ]
+    }
+  ],
+  "fonts" : {
+
+  },
+  "format" : "glyphgrid",
+  "guides" : [
+
+  ],
+  "version" : 1
+}

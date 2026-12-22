@@ -1,0 +1,788 @@
+{
+  "elements" : [
+    {
+      "anchors" : [
+
+      ],
+      "automatic" : true,
+      "box" : {
+        "height" : 1,
+        "origin" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "width" : 44
+      },
+      "crowStyle" : "Orthogonal",
+      "end" : {
+        "cell" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "offset" : 0.5,
+        "side" : "Right"
+      },
+      "endTip" : "Arrow",
+      "hidden" : false,
+      "id" : "E37FD736-FE50-4E72-94A1-B38EDC367018",
+      "kind" : "Text",
+      "labelOffset" : {
+        "x" : 0,
+        "y" : -1
+      },
+      "labelPosition" : 0.5,
+      "locked" : false,
+      "marks" : [
+
+      ],
+      "name" : "Title",
+      "opacity" : 0.42,
+      "routing" : "Orthogonal",
+      "start" : {
+        "cell" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "offset" : 0.5,
+        "side" : "Right"
+      },
+      "startTip" : "None",
+      "style" : {
+        "border" : "None",
+        "borderInk" : "",
+        "dashOff" : 1,
+        "dashOn" : 0,
+        "figLayout" : "Default",
+        "fill" : "",
+        "fillInk" : "",
+        "font" : "Standard",
+        "horizontal" : "Left",
+        "ink" : "#5979d9",
+        "lineShift" : 0,
+        "opaque" : false,
+        "padding" : 0,
+        "reverseRows" : false,
+        "shadow" : "",
+        "shadowInk" : "",
+        "shadowOffset" : {
+          "x" : 1,
+          "y" : 1
+        },
+        "sweep" : "Across",
+        "vertical" : "Top",
+        "wrap" : false
+      },
+      "text" : "REQUEST PIPELINE",
+      "waypoints" : [
+
+      ]
+    },
+    {
+      "anchors" : [
+
+      ],
+      "automatic" : true,
+      "box" : {
+        "height" : 1,
+        "origin" : {
+          "x" : 0,
+          "y" : 2
+        },
+        "width" : 44
+      },
+      "crowStyle" : "Orthogonal",
+      "end" : {
+        "cell" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "offset" : 0.5,
+        "side" : "Right"
+      },
+      "endTip" : "Arrow",
+      "hidden" : false,
+      "id" : "F1DAB9D8-5C34-4D53-8D6F-9D7A7AD04477",
+      "kind" : "Text",
+      "labelOffset" : {
+        "x" : 0,
+        "y" : -1
+      },
+      "labelPosition" : 0.5,
+      "locked" : false,
+      "marks" : [
+
+      ],
+      "name" : "Subtitle",
+      "opacity" : 0.42,
+      "routing" : "Orthogonal",
+      "start" : {
+        "cell" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "offset" : 0.5,
+        "side" : "Right"
+      },
+      "startTip" : "None",
+      "style" : {
+        "border" : "None",
+        "borderInk" : "",
+        "dashOff" : 1,
+        "dashOn" : 0,
+        "figLayout" : "Default",
+        "fill" : "",
+        "fillInk" : "",
+        "font" : "Standard",
+        "horizontal" : "Left",
+        "ink" : "",
+        "lineShift" : 0,
+        "opaque" : false,
+        "padding" : 0,
+        "reverseRows" : false,
+        "shadow" : "",
+        "shadowInk" : "",
+        "shadowOffset" : {
+          "x" : 1,
+          "y" : 1
+        },
+        "sweep" : "Across",
+        "vertical" : "Top",
+        "wrap" : false
+      },
+      "text" : "01  /  SYSTEM OVERVIEW",
+      "waypoints" : [
+
+      ]
+    },
+    {
+      "anchors" : [
+
+      ],
+      "automatic" : true,
+      "box" : {
+        "height" : 5,
+        "origin" : {
+          "x" : 0,
+          "y" : 5
+        },
+        "width" : 13
+      },
+      "crowStyle" : "Orthogonal",
+      "end" : {
+        "cell" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "offset" : 0.5,
+        "side" : "Right"
+      },
+      "endTip" : "Arrow",
+      "hidden" : false,
+      "id" : "E4817A55-B73E-407B-B33A-DC0CC7387B22",
+      "kind" : "Rectangle",
+      "labelOffset" : {
+        "x" : 0,
+        "y" : -1
+      },
+      "labelPosition" : 0.5,
+      "locked" : false,
+      "marks" : [
+
+      ],
+      "name" : "Client",
+      "opacity" : 0.42,
+      "routing" : "Orthogonal",
+      "start" : {
+        "cell" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "offset" : 0.5,
+        "side" : "Right"
+      },
+      "startTip" : "None",
+      "style" : {
+        "border" : "Rounded",
+        "borderInk" : "#5979d9",
+        "dashOff" : 1,
+        "dashOn" : 0,
+        "figLayout" : "Default",
+        "fill" : "",
+        "fillInk" : "",
+        "font" : "Standard",
+        "horizontal" : "Center",
+        "ink" : "",
+        "lineShift" : 0,
+        "opaque" : true,
+        "padding" : 0,
+        "reverseRows" : false,
+        "shadow" : "",
+        "shadowInk" : "",
+        "shadowOffset" : {
+          "x" : 1,
+          "y" : 1
+        },
+        "sweep" : "Across",
+        "vertical" : "Middle",
+        "wrap" : false
+      },
+      "text" : "CLIENT",
+      "waypoints" : [
+
+      ]
+    },
+    {
+      "anchors" : [
+
+      ],
+      "automatic" : true,
+      "box" : {
+        "height" : 5,
+        "origin" : {
+          "x" : 22,
+          "y" : 5
+        },
+        "width" : 17
+      },
+      "crowStyle" : "Orthogonal",
+      "end" : {
+        "cell" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "offset" : 0.5,
+        "side" : "Right"
+      },
+      "endTip" : "Arrow",
+      "hidden" : false,
+      "id" : "82F223EB-B760-49C2-BFAF-41EDA3203883",
+      "kind" : "Rectangle",
+      "labelOffset" : {
+        "x" : 0,
+        "y" : -1
+      },
+      "labelPosition" : 0.5,
+      "locked" : false,
+      "marks" : [
+
+      ],
+      "name" : "Gateway",
+      "opacity" : 0.42,
+      "routing" : "Orthogonal",
+      "start" : {
+        "cell" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "offset" : 0.5,
+        "side" : "Right"
+      },
+      "startTip" : "None",
+      "style" : {
+        "border" : "Rounded",
+        "borderInk" : "#966bc4",
+        "dashOff" : 1,
+        "dashOn" : 0,
+        "figLayout" : "Default",
+        "fill" : "",
+        "fillInk" : "",
+        "font" : "Standard",
+        "horizontal" : "Center",
+        "ink" : "",
+        "lineShift" : 0,
+        "opaque" : true,
+        "padding" : 0,
+        "reverseRows" : false,
+        "shadow" : "",
+        "shadowInk" : "",
+        "shadowOffset" : {
+          "x" : 1,
+          "y" : 1
+        },
+        "sweep" : "Across",
+        "vertical" : "Middle",
+        "wrap" : false
+      },
+      "text" : "API GATEWAY",
+      "waypoints" : [
+
+      ]
+    },
+    {
+      "anchors" : [
+
+      ],
+      "automatic" : true,
+      "box" : {
+        "height" : 5,
+        "origin" : {
+          "x" : 48,
+          "y" : 5
+        },
+        "width" : 13
+      },
+      "crowStyle" : "Orthogonal",
+      "end" : {
+        "cell" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "offset" : 0.5,
+        "side" : "Right"
+      },
+      "endTip" : "Arrow",
+      "hidden" : false,
+      "id" : "A6319A0D-56DD-454E-98D5-7C37FC84563F",
+      "kind" : "Rectangle",
+      "labelOffset" : {
+        "x" : 0,
+        "y" : -1
+      },
+      "labelPosition" : 0.5,
+      "locked" : false,
+      "marks" : [
+
+      ],
+      "name" : "Worker",
+      "opacity" : 0.42,
+      "routing" : "Orthogonal",
+      "start" : {
+        "cell" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "offset" : 0.5,
+        "side" : "Right"
+      },
+      "startTip" : "None",
+      "style" : {
+        "border" : "Rounded",
+        "borderInk" : "#367f71",
+        "dashOff" : 1,
+        "dashOn" : 0,
+        "figLayout" : "Default",
+        "fill" : "",
+        "fillInk" : "",
+        "font" : "Standard",
+        "horizontal" : "Center",
+        "ink" : "",
+        "lineShift" : 0,
+        "opaque" : true,
+        "padding" : 0,
+        "reverseRows" : false,
+        "shadow" : "",
+        "shadowInk" : "",
+        "shadowOffset" : {
+          "x" : 1,
+          "y" : 1
+        },
+        "sweep" : "Across",
+        "vertical" : "Middle",
+        "wrap" : false
+      },
+      "text" : "WORKER",
+      "waypoints" : [
+
+      ]
+    },
+    {
+      "anchors" : [
+
+      ],
+      "automatic" : true,
+      "box" : {
+        "height" : 5,
+        "origin" : {
+          "x" : 22,
+          "y" : 15
+        },
+        "width" : 17
+      },
+      "crowStyle" : "Orthogonal",
+      "end" : {
+        "cell" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "offset" : 0.5,
+        "side" : "Right"
+      },
+      "endTip" : "Arrow",
+      "hidden" : false,
+      "id" : "02017508-181B-4CE0-BACB-BD431B9437F1",
+      "kind" : "Rectangle",
+      "labelOffset" : {
+        "x" : 0,
+        "y" : -1
+      },
+      "labelPosition" : 0.5,
+      "locked" : false,
+      "marks" : [
+
+      ],
+      "name" : "Storage",
+      "opacity" : 0.42,
+      "routing" : "Orthogonal",
+      "start" : {
+        "cell" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "offset" : 0.5,
+        "side" : "Right"
+      },
+      "startTip" : "None",
+      "style" : {
+        "border" : "Rounded",
+        "borderInk" : "#5979d9",
+        "dashOff" : 1,
+        "dashOn" : 0,
+        "figLayout" : "Default",
+        "fill" : "",
+        "fillInk" : "",
+        "font" : "Standard",
+        "horizontal" : "Center",
+        "ink" : "",
+        "lineShift" : 0,
+        "opaque" : true,
+        "padding" : 0,
+        "reverseRows" : false,
+        "shadow" : "",
+        "shadowInk" : "",
+        "shadowOffset" : {
+          "x" : 1,
+          "y" : 1
+        },
+        "sweep" : "Across",
+        "vertical" : "Middle",
+        "wrap" : false
+      },
+      "text" : "CACHE\n& STORAGE",
+      "waypoints" : [
+
+      ]
+    },
+    {
+      "anchors" : [
+
+      ],
+      "automatic" : true,
+      "box" : {
+        "height" : 1,
+        "origin" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "width" : 1
+      },
+      "crowStyle" : "Orthogonal",
+      "end" : {
+        "cell" : {
+          "x" : 30,
+          "y" : 7
+        },
+        "offset" : 0.5,
+        "side" : "Left",
+        "target" : "82F223EB-B760-49C2-BFAF-41EDA3203883"
+      },
+      "endTip" : "Arrow",
+      "hidden" : false,
+      "id" : "DE471E70-AD87-4A7B-9FF7-A8864F23C848",
+      "kind" : "Line",
+      "labelOffset" : {
+        "x" : 0,
+        "y" : -1
+      },
+      "labelPosition" : 0.5,
+      "locked" : false,
+      "marks" : [
+
+      ],
+      "name" : "Client → Gateway",
+      "opacity" : 0.42,
+      "routing" : "Orthogonal",
+      "start" : {
+        "cell" : {
+          "x" : 6,
+          "y" : 7
+        },
+        "offset" : 0.5,
+        "side" : "Right",
+        "target" : "E4817A55-B73E-407B-B33A-DC0CC7387B22"
+      },
+      "startTip" : "None",
+      "style" : {
+        "border" : "Light",
+        "borderInk" : "",
+        "dashOff" : 1,
+        "dashOn" : 0,
+        "figLayout" : "Default",
+        "fill" : "",
+        "fillInk" : "",
+        "font" : "Standard",
+        "horizontal" : "Left",
+        "ink" : "",
+        "lineShift" : 0,
+        "opaque" : false,
+        "padding" : 0,
+        "reverseRows" : false,
+        "shadow" : "",
+        "shadowInk" : "",
+        "shadowOffset" : {
+          "x" : 1,
+          "y" : 1
+        },
+        "sweep" : "Across",
+        "vertical" : "Top",
+        "wrap" : false
+      },
+      "text" : "",
+      "waypoints" : [
+
+      ]
+    },
+    {
+      "anchors" : [
+
+      ],
+      "automatic" : true,
+      "box" : {
+        "height" : 1,
+        "origin" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "width" : 1
+      },
+      "crowStyle" : "Orthogonal",
+      "end" : {
+        "cell" : {
+          "x" : 54,
+          "y" : 7
+        },
+        "offset" : 0.5,
+        "side" : "Left",
+        "target" : "A6319A0D-56DD-454E-98D5-7C37FC84563F"
+      },
+      "endTip" : "Arrow",
+      "hidden" : false,
+      "id" : "B8D8521D-FCEB-4416-9B3E-895A3A845717",
+      "kind" : "Line",
+      "labelOffset" : {
+        "x" : 0,
+        "y" : -1
+      },
+      "labelPosition" : 0.5,
+      "locked" : false,
+      "marks" : [
+
+      ],
+      "name" : "Gateway → Worker",
+      "opacity" : 0.42,
+      "routing" : "Orthogonal",
+      "start" : {
+        "cell" : {
+          "x" : 30,
+          "y" : 7
+        },
+        "offset" : 0.5,
+        "side" : "Right",
+        "target" : "82F223EB-B760-49C2-BFAF-41EDA3203883"
+      },
+      "startTip" : "None",
+      "style" : {
+        "border" : "Light",
+        "borderInk" : "",
+        "dashOff" : 1,
+        "dashOn" : 0,
+        "figLayout" : "Default",
+        "fill" : "",
+        "fillInk" : "",
+        "font" : "Standard",
+        "horizontal" : "Left",
+        "ink" : "",
+        "lineShift" : 0,
+        "opaque" : false,
+        "padding" : 0,
+        "reverseRows" : false,
+        "shadow" : "",
+        "shadowInk" : "",
+        "shadowOffset" : {
+          "x" : 1,
+          "y" : 1
+        },
+        "sweep" : "Across",
+        "vertical" : "Top",
+        "wrap" : false
+      },
+      "text" : "",
+      "waypoints" : [
+
+      ]
+    },
+    {
+      "anchors" : [
+
+      ],
+      "automatic" : true,
+      "box" : {
+        "height" : 1,
+        "origin" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "width" : 1
+      },
+      "crowStyle" : "Orthogonal",
+      "end" : {
+        "cell" : {
+          "x" : 30,
+          "y" : 17
+        },
+        "offset" : 0.5,
+        "side" : "Top",
+        "target" : "02017508-181B-4CE0-BACB-BD431B9437F1"
+      },
+      "endTip" : "Arrow",
+      "hidden" : false,
+      "id" : "8C6490D8-8049-49A6-B9E4-1397BF5DF8E4",
+      "kind" : "Line",
+      "labelOffset" : {
+        "x" : 0,
+        "y" : -1
+      },
+      "labelPosition" : 0.5,
+      "locked" : false,
+      "marks" : [
+
+      ],
+      "name" : "Gateway → Storage",
+      "opacity" : 0.42,
+      "routing" : "Orthogonal",
+      "start" : {
+        "cell" : {
+          "x" : 30,
+          "y" : 7
+        },
+        "offset" : 0.5,
+        "side" : "Bottom",
+        "target" : "82F223EB-B760-49C2-BFAF-41EDA3203883"
+      },
+      "startTip" : "None",
+      "style" : {
+        "border" : "Light",
+        "borderInk" : "",
+        "dashOff" : 1,
+        "dashOn" : 0,
+        "figLayout" : "Default",
+        "fill" : "",
+        "fillInk" : "",
+        "font" : "Standard",
+        "horizontal" : "Left",
+        "ink" : "",
+        "lineShift" : 0,
+        "opaque" : false,
+        "padding" : 0,
+        "reverseRows" : false,
+        "shadow" : "",
+        "shadowInk" : "",
+        "shadowOffset" : {
+          "x" : 1,
+          "y" : 1
+        },
+        "sweep" : "Across",
+        "vertical" : "Top",
+        "wrap" : false
+      },
+      "text" : "",
+      "waypoints" : [
+
+      ]
+    },
+    {
+      "anchors" : [
+
+      ],
+      "automatic" : true,
+      "box" : {
+        "height" : 1,
+        "origin" : {
+          "x" : 0,
+          "y" : 22
+        },
+        "width" : 30
+      },
+      "crowStyle" : "Orthogonal",
+      "end" : {
+        "cell" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "offset" : 0.5,
+        "side" : "Right"
+      },
+      "endTip" : "Arrow",
+      "hidden" : false,
+      "id" : "C5398441-42C6-4311-B5EE-255627E5914B",
+      "kind" : "Text",
+      "labelOffset" : {
+        "x" : 0,
+        "y" : -1
+      },
+      "labelPosition" : 0.5,
+      "locked" : false,
+      "marks" : [
+
+      ],
+      "name" : "Caption",
+      "opacity" : 0.42,
+      "routing" : "Orthogonal",
+      "start" : {
+        "cell" : {
+          "x" : 0,
+          "y" : 0
+        },
+        "offset" : 0.5,
+        "side" : "Right"
+      },
+      "startTip" : "None",
+      "style" : {
+        "border" : "None",
+        "borderInk" : "",
+        "dashOff" : 1,
+        "dashOn" : 0,
+        "figLayout" : "Default",
+        "fill" : "",
+        "fillInk" : "",
+        "font" : "Standard",
+        "horizontal" : "Left",
+        "ink" : "#367f71",
+        "lineShift" : 0,
+        "opaque" : false,
+        "padding" : 0,
+        "reverseRows" : false,
+        "shadow" : "",
+        "shadowInk" : "",
+        "shadowOffset" : {
+          "x" : 1,
+          "y" : 1
+        },
+        "sweep" : "Across",
+        "vertical" : "Top",
+        "wrap" : false
+      },
+      "text" : "→  request flow",
+      "waypoints" : [
+
+      ]
+    }
+  ],
+  "fonts" : {
+
+  },
+  "format" : "glyphgrid",
+  "guides" : [
+
+  ],
+  "version" : 1
+}

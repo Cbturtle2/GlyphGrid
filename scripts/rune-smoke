@@ -1,0 +1,63 @@
+#!/bin/bash
+# Exercise the shipped editor with Rune's real input dispatcher and renderer.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+app="$PWD/dist/GlyphGrid.app/Contents/MacOS/GlyphGrid"
+work="$(mktemp -d -t glyphgrid-rune-check)"
+trap 'rm -rf "$work"' EXIT
+export GLYPHGRID_LIBRARY="$work/library"
+python3 - "$work" <<'PY'
+import json
+import pathlib
+import sys
+
+base = pathlib.Path(sys.argv[1])
+sample = json.loads(pathlib.Path("Examples/Request-Pipeline.glyphgrid").read_text())
+(base / "sample.glyphgrid").write_text(json.dumps(sample))
+gateway = next(e["id"] for e in sample["elements"] if e["name"] == "Gateway")
+events = [
+    {"t": 0.10, "type": "tap", "key": "select-" + gateway},
+    {"t": 0.20, "type": "key", "name": "Right"},
+    {"t": 0.32, "type": "key", "name": "z", "cmd": True},
+    {"t": 0.45, "type": "tap", "key": "export"},
+]
+(base / "edit.json").write_text(json.dumps({"events": events}))
+events = [
+    {"t": 0.10, "type": "tap", "key": "new-tab"},
+    {"t": 0.20, "type": "tap", "key": "tool-Rectangle"},
+    {"t": 0.35, "type": "drag", "x": 365, "y": 335, "dx": 180, "dy": 108, "dur": 0.20},
+    {"t": 0.66, "type": "key", "name": "Enter"},
+    {"t": 0.78, "type": "type", "text": "Rune QA node", "every": 0.013},
+    {"t": 1.04, "type": "tap", "key": "dialog/confirm"},
+    {"t": 1.23, "type": "key", "name": "s", "cmd": True},
+    {"t": 1.40, "type": "file-dialog", "path": str(base / "created.glyphgrid")},
+    {"t": 1.52, "type": "tap", "key": "export"},
+]
+(base / "create.json").write_text(json.dumps({"events": events}))
+PY
+"$app" --document "$work/sample.glyphgrid" --size 1240x800 \
+    --script "$work/edit.json" --at 0.6 --tree "$work/edit-tree.json"
+"$app" --size 1240x800 --script "$work/create.json" --at 1.7 \
+    --snap "$work/editor.png" --tree "$work/create-tree.json"
+python3 - "$work" <<'PY'
+import json
+import pathlib
+import sys
+
+base = pathlib.Path(sys.argv[1])
+scene = json.loads((base / "edit-tree.json").read_text())
+assert not scene["warnings"], scene["warnings"]
+assert any("CLIENT   ├────────→┤  API GATEWAY  ├────────→┤  WORKER" in e.get("text", "")
+           for e in scene["elements"]), "Connector output after undo is incorrect"
+created = json.loads((base / "created.glyphgrid").read_text())
+assert len(created["elements"]) == 1, "The saved drawing should contain one new layer"
+assert created["elements"][0]["kind"] == "Rectangle"
+assert created["elements"][0]["text"] == "Rune QA node"
+assert created["elements"][0]["box"]["width"] > 10, "The draw gesture did not resize the new shape"
+scene = json.loads((base / "create-tree.json").read_text())
+assert not scene["warnings"], scene["warnings"]
+assert any(e.get("role") == "dialog" and e.get("label") == "Export diagram" for e in scene["elements"])
+assert any("Rune QA node" in e.get("text", "") for e in scene["elements"])
+assert (base / "editor.png").read_bytes().startswith(b"\x89PNG\r\n\x1a\n")
+print("Rune drawing, editing, undo, saving, and export preview passed.")
+PY

@@ -1,0 +1,24 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+rev=eb5ae6c9f77b1a0051d8e1e5ee936ebea086bb90
+sha=4d066a45f937b0f9b7725fd670352e4df543eeedb1d9f9184686ff79a99af29d
+root="$PWD/.build/rune-deps"
+target="$root/rune"
+if [[ -f "$target/.glyphgrid-revision" ]] && [[ "$(cat "$target/.glyphgrid-revision")" == "$rev" ]]; then exit 0; fi
+if [[ "${GLYPHGRID_OFFLINE:-0}" == "1" ]]; then
+  echo "Missing pinned Rune source. Run ./scripts/fetch-rune online first." >&2
+  exit 1
+fi
+mkdir -p "$root"
+scratch="$(mktemp -d "$root/stage.XXXXXX")"
+trap 'rm -rf "$scratch"' EXIT
+archive="$scratch/rune.tar.gz"
+curl -fLS --retry 2 "https://codeload.github.com/anomalyco/rune/tar.gz/$rev" -o "$archive"
+actual="$(shasum -a 256 "$archive" | cut -d ' ' -f 1)"
+if [[ "$actual" != "$sha" ]]; then echo "Rune archive checksum mismatch." >&2; exit 1; fi
+mkdir "$scratch/source"
+tar -xzf "$archive" --strip-components=1 -C "$scratch/source"
+echo "$rev" > "$scratch/source/.glyphgrid-revision"
+rm -rf "$target"
+mv "$scratch/source" "$target"
